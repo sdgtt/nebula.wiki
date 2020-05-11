@@ -21,3 +21,5 @@ TFTP_DIRECTORY="/tftpboot"
 TFTP_ADDRESS="0.0.0.0:69"
 TFTP_OPTIONS="--secure --ipv4"
 ```
+
+Put necessary files in `/tftp`
